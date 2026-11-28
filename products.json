@@ -1,0 +1,289 @@
+{
+  "store": "Legacy Scents",
+  "demo": true,
+  "currency": "USD",
+  "businessWhatsapp": "0969611579",
+  "businessWhatsappVerifiedForOrders": false,
+  "instagram": "legacyscentsgda",
+  "tiktok": "legacyscents02",
+  "products": [
+    {
+      "id": "le-male-elixir",
+      "brand": "Jean Paul Gaultier",
+      "name": "Le Male Elixir",
+      "image": "/catalog/le-male-elixir.png",
+      "variants": [
+        {
+          "id": "le-male-elixir-decant-2ml",
+          "format": "decant",
+          "sizeMl": 2,
+          "priceUsd": 6.75
+        },
+        {
+          "id": "le-male-elixir-decant-5ml",
+          "format": "decant",
+          "sizeMl": 5,
+          "priceUsd": 12
+        },
+        {
+          "id": "le-male-elixir-decant-10ml",
+          "format": "decant",
+          "sizeMl": 10,
+          "priceUsd": 21
+        },
+        {
+          "id": "le-male-elixir-sellado",
+          "format": "sellado",
+          "sizeMl": null,
+          "priceUsd": 160
+        },
+        {
+          "id": "le-male-elixir-2-sprays",
+          "format": "sprays",
+          "sprays": 2,
+          "priceUsd": 3.5
+        },
+        {
+          "id": "le-male-elixir-4-sprays",
+          "format": "sprays",
+          "sprays": 4,
+          "priceUsd": 6.5
+        }
+      ],
+      "notes": [
+        "Vainilla",
+        "Miel",
+        "Haba tonka",
+        "Lavanda",
+        "Tabaco",
+        "Menta"
+      ],
+      "source": "Fotografía de ficha comercial proporcionada para la demo; precio sujeto a confirmación"
+    },
+    {
+      "id": "born-in-roma-intense",
+      "brand": "Valentino",
+      "name": "Born in Roma Intense",
+      "image": "/catalog/born-in-roma-intense.png",
+      "variants": [
+        {
+          "id": "born-in-roma-intense-decant-2ml",
+          "format": "decant",
+          "sizeMl": 2,
+          "priceUsd": 6.75
+        },
+        {
+          "id": "born-in-roma-intense-decant-5ml",
+          "format": "decant",
+          "sizeMl": 5,
+          "priceUsd": 12.5
+        },
+        {
+          "id": "born-in-roma-intense-decant-10ml",
+          "format": "decant",
+          "sizeMl": 10,
+          "priceUsd": 22
+        },
+        {
+          "id": "born-in-roma-intense-sellado",
+          "format": "sellado",
+          "sizeMl": null,
+          "priceUsd": 155
+        },
+        {
+          "id": "born-in-roma-intense-2-sprays",
+          "format": "sprays",
+          "sprays": 2,
+          "priceUsd": 3.25
+        },
+        {
+          "id": "born-in-roma-intense-4-sprays",
+          "format": "sprays",
+          "sprays": 4,
+          "priceUsd": 6.25
+        }
+      ],
+      "notes": [
+        "Lavanda",
+        "Vainilla",
+        "Vetiver"
+      ],
+      "source": "Fotografía de ficha comercial proporcionada para la demo; precio sujeto a confirmación"
+    },
+    {
+      "id": "eros-edp",
+      "brand": "Versace",
+      "name": "Eros EDP",
+      "image": "/catalog/eros-edp.png",
+      "variants": [
+        {
+          "id": "eros-edp-decant-2ml",
+          "format": "decant",
+          "sizeMl": 2,
+          "priceUsd": 5.75
+        },
+        {
+          "id": "eros-edp-decant-5ml",
+          "format": "decant",
+          "sizeMl": 5,
+          "priceUsd": 9.5
+        },
+        {
+          "id": "eros-edp-decant-10ml",
+          "format": "decant",
+          "sizeMl": 10,
+          "priceUsd": 15
+        },
+        {
+          "id": "eros-edp-sellado",
+          "format": "sellado",
+          "sizeMl": null,
+          "priceUsd": 120
+        },
+        {
+          "id": "eros-edp-2-sprays",
+          "format": "sprays",
+          "sprays": 2,
+          "priceUsd": 2.25
+        },
+        {
+          "id": "eros-edp-4-sprays",
+          "format": "sprays",
+          "sprays": 4,
+          "priceUsd": 4.5
+        }
+      ],
+      "notes": [
+        "Menta",
+        "Vainilla",
+        "Manzana caramelizada",
+        "Limón",
+        "Ambroxan",
+        "Mandarina"
+      ],
+      "source": "Fotografía de ficha comercial proporcionada para la demo; precio sujeto a confirmación"
+    },
+    {
+      "id": "9pm",
+      "brand": "Afnan",
+      "name": "9PM",
+      "image": "/catalog/9pm.png",
+      "variants": [
+        {
+          "id": "9pm-decant-2ml",
+          "format": "decant",
+          "sizeMl": 2,
+          "priceUsd": 3.75
+        },
+        {
+          "id": "9pm-decant-5ml",
+          "format": "decant",
+          "sizeMl": 5,
+          "priceUsd": 6.75
+        },
+        {
+          "id": "9pm-decant-10ml",
+          "format": "decant",
+          "sizeMl": 10,
+          "priceUsd": 12.5
+        },
+        {
+          "id": "9pm-sellado",
+          "format": "sellado",
+          "sizeMl": null,
+          "priceUsd": 65
+        },
+        {
+          "id": "9pm-2-sprays",
+          "format": "sprays",
+          "sprays": 2,
+          "priceUsd": 1
+        },
+        {
+          "id": "9pm-4-sprays",
+          "format": "sprays",
+          "sprays": 4,
+          "priceUsd": 2
+        }
+      ],
+      "notes": [
+        "Vainilla",
+        "Manzana",
+        "Canela",
+        "Haba tonka",
+        "Lavanda",
+        "Ámbar"
+      ],
+      "source": "Fotografía de ficha comercial proporcionada para la demo; precio sujeto a confirmación"
+    },
+    {
+      "id": "odyssey-mandarin-sky",
+      "brand": "Armaf",
+      "name": "Odyssey Mandarin Sky",
+      "image": "/catalog/odyssey-mandarin-sky.png",
+      "variants": [
+        {
+          "id": "odyssey-mandarin-sky-decant-2ml",
+          "format": "decant",
+          "sizeMl": 2,
+          "priceUsd": 3.5
+        },
+        {
+          "id": "odyssey-mandarin-sky-decant-5ml",
+          "format": "decant",
+          "sizeMl": 5,
+          "priceUsd": 6.75
+        },
+        {
+          "id": "odyssey-mandarin-sky-decant-10ml",
+          "format": "decant",
+          "sizeMl": 10,
+          "priceUsd": 12.25
+        },
+        {
+          "id": "odyssey-mandarin-sky-sellado",
+          "format": "sellado",
+          "sizeMl": null,
+          "priceUsd": 65
+        },
+        {
+          "id": "odyssey-mandarin-sky-2-sprays",
+          "format": "sprays",
+          "sprays": 2,
+          "priceUsd": 1
+        },
+        {
+          "id": "odyssey-mandarin-sky-4-sprays",
+          "format": "sprays",
+          "sprays": 4,
+          "priceUsd": 2
+        }
+      ],
+      "notes": [
+        "Caramelo",
+        "Mandarina",
+        "Naranja",
+        "Haba tonka",
+        "Ambroxan",
+        "Cedro"
+      ],
+      "source": "Fotografía de ficha comercial proporcionada para la demo; precio sujeto a confirmación"
+    },
+    {
+      "id": "dior-homme-intense-edp",
+      "brand": "Dior",
+      "name": "Dior Homme Intense EDP",
+      "image": "/catalog/dior-homme-intense-edp.png",
+      "variants": [
+        {
+          "id": "dior-homme-intense-edp-sellado",
+          "format": "sellado",
+          "sizeMl": 100,
+          "priceUsd": 174.99
+        }
+      ],
+      "notes": [],
+      "source": "Fotografía de ficha comercial proporcionada para la demo; precio sujeto a confirmación"
+    }
+  ]
+}
